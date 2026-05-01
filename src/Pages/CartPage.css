@@ -1,0 +1,87 @@
+.cart-ul{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    list-style: none;
+    background-color: lightcyan;
+    width: 400px;
+    border-radius: 10px;
+    color: #483D8B;
+    font-weight: 600;
+    box-sizing: border-box;
+    padding: 20px;
+}
+
+.cart-ul-div{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.cart-li{
+    border-bottom: 2px solid #483D8B;
+    padding: 30px;
+    width: 400px;
+    box-sizing: border-box;
+}
+
+#cart-delete-btn{
+     background: none;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+  color: red;
+  font-size: 20px;
+  position: relative;
+  left:250px;
+  top:-50px;
+}
+
+#cart-delete-btn:hover{
+    transform: scale(1.2);
+  color: darkred;
+}
+
+.cart-delete-btn-label{
+  position: relative;
+  left:253px;
+  top:-54px;
+  cursor: pointer;
+}
+
+.cart-hotel-name{
+    text-align: center;
+}
+
+.cart-page-heading{
+    text-align: center;
+    color: #483D8B;
+}
+
+.cart-page-div{
+    margin-bottom: 50px;
+}
+
+.cart-value{
+    color: #483D8B;
+    font-weight: bold;
+    font-size: 20px;
+    position: relative;
+    left: 510px;
+}
+
+.buy{
+    color: white;
+    padding: 15px;
+    border-radius: 15px;
+    border: none;
+    background-color: #483D8B;
+    position: relative;
+    left:570px;
+    cursor:pointer;
+}
+
+.buy:hover{
+   background-color: #4B0082;
+}

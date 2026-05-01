@@ -1,0 +1,109 @@
+.booking-form-img{
+    width: 350px;
+    height: 200px;
+    border-radius: 10px 10px 0 0;
+}
+
+.booking-form-heading{
+    text-align: center;
+    color: #483D8B;
+    font-size: 25px;
+}
+
+.booking-form-div{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;
+    margin-bottom: 80px;
+}
+
+.booking-form{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 350px;
+    height: 210px;
+    align-items: center;
+    gap: 10px;
+    background-color: lightcyan;
+    border-radius: 0 0 10px 10px;
+    color: #483D8B;
+    font-weight: 600;
+}
+
+.booking-form div{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+}
+
+.booking-form-hotel-details{
+    color: #483D8B;
+    background-color: lightcyan;
+    width: 350px;
+    text-align: center;
+    font-weight: 600;
+    padding-top: 5px;
+}
+
+.booking-form-hotel-name{
+    font-size: 25px;
+}
+
+input[type="date"] {
+  padding: 8px 10px;
+  border: 1.5px solid #483D8B;
+  border-radius: 8px;
+  font-size: 13px;
+  outline: none;
+  transition: border-color .2s, box-shadow .2s;
+}
+
+#guests{
+    padding: 5px 5px;
+    width: 30px;
+  border: 1.5px solid #483D8B;
+  border-radius: 8px;
+  font-size: 13px;
+}
+
+.guests-label{
+    position: relative;
+    left: -57px;
+}
+
+.checkout-label{
+    position: relative;
+    left: -4px;
+}
+
+#checkin{
+    position: relative;
+    left: 5px;
+}
+
+#guests{
+    position: relative;
+    left: -50px;
+}
+
+.booking-form-btn{
+    background-color: #483D8B;
+    padding: 10px;
+    border-radius: 8px;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.booking-form-btn:hover{
+    background-color: #4B0082;
+}
+
+.booking-form div{
+    position: relative;
+    top: -10px;
+}

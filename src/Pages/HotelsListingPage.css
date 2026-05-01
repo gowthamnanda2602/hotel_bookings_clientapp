@@ -1,0 +1,12 @@
+.hotels-list-ul{
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 100px 5px;
+  margin: 80px;
+  list-style: none;
+}
+
+.hotels-list-heading{
+    color: #483D8B;
+    text-align: center;
+}
